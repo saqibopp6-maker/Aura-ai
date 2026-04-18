@@ -1,0 +1,6 @@
+{
+  "name": "Aura AI",
+  "description": "Futuristic AI image generator with voice-activated search and premium dark UI.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
